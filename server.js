@@ -10,7 +10,7 @@ const ORDER_FILE = "orders.json";
 
 let orders = [];
 
-let shopOpen = true;
+let shopOpen = false;
 
 
 // Alte Bestellungen laden
